@@ -4,11 +4,10 @@ Welcome to the oss-cnpm wiki!
 
 ```bash
 # oss-cnpm env
-export OSS_CNPM_BUCKET=your-bucket
-export OSS_CNPM_ID=your-id
-export OSS_CNPM_SECRET=your-secret
-export OSS_CNPM_MODE=public-or-private
-export OSS_CNPM_PUBLIC_ROOT=http://xxx
+export OSS_CNPM_BUCKET=xxxx
+export OSS_CNPM_ID=xxxx
+export OSS_CNPM_SECRET=xxxx
+export OSS_CNPM_BUCKET2=xxxx
 ```
 
 Please use twitter account to visit, allows: `@deadhorse_busi`, `@fengmk2`
