@@ -12,4 +12,4 @@ export OSS_CNPM_BUCKET2=xxxx
 
 Please use twitter account to visit, allows: `@deadhorse_busi`, `@fengmk2`
 
-http://t.cn/Rw0ugc8 
+https://t.co/tdU8BPchgB
